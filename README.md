@@ -1,4 +1,4 @@
-# 📊 Employee Productivity & Workforce Analytics Dashboard
+# Employee Productivity & Workforce Analytics Dashboard
 
 An interactive, 6-page **Power BI** reporting solution built to monitor workforce efficiency, task completion rates, and quality metrics across **83 employees**, **8 supervisors**, **5 departments**, and **4 office locations**.
 
@@ -12,7 +12,7 @@ Operations and HR managers often rely on static spreadsheets that delay quality 
 
 ---
 
-## 📈 Executive Findings & Strategic Recommendations
+## Executive Findings & Strategic Recommendations
 
 ### Key Operational Findings
 * **Solid Baseline Efficiency with Wide Performer Variance:** Overall organizational efficiency averages **78.71%** across **7.63 average hours per task**, with top-performing individuals reaching **95.55%** while lower-tier outliers dip into the `<60%` review zone.
@@ -27,7 +27,7 @@ Operations and HR managers often rely on static spreadsheets that delay quality 
 
 ---
 
-## 📸 Complete 6-Page Dashboard Gallery
+## Complete 6-Page Dashboard Gallery
 
 | 1. Executive Overview | 2. Department & Job Role |
 | :---: | :---: |
@@ -61,5 +61,5 @@ Built end-to-end in **Power BI Desktop** using structured data modeling, custom 
 ---
 
 ## 📂 Explore the Project
-* **Interactive Power BI File:** Download [`EMPLOYEE_PRODUCTIVITY_DASHBOARD_HjWf_3.pbix`](EMPLOYEE_PRODUCTIVITY_DASHBOARD_HjWf_3.pbix) and open in Power BI Desktop.
+* **Interactive Power BI File:** Download [`EMPLOYEE_PRODUCTIVITY_DASHBOARD.pbix`](EMPLOYEE_PRODUCTIVITY_DASHBOARD.pbix) and open in Power BI Desktop.
 * **Full 6-Page Visual Walkthrough:** View [`Employee_Productivity_Dashboard.pdf`](Employee_Productivity_Dashboard.pdf) directly in your browser without needing Power BI installed.
